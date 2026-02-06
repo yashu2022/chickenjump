@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken Jump</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-overlay">
+            <div id="start-screen" class="overlay-content">
+                <h1>Chicken Jump</h1>
+                <p>Jump over the spikes to survive!</p>
+                <div class="high-score-box">Best: <span id="best-score-start">0</span></div>
+                <button id="start-btn">Start Game</button>
+            </div>
+            <div id="game-over-screen" class="overlay-content hidden">
+                <h1>Game Over</h1>
+                <p>Your Score: <span id="final-score">0</span></p>
+                <div class="high-score-box">Best: <span id="best-score-over">0</span></div>
+                <button id="restart-btn">Try Again</button>
+            </div>
+            <div id="score-display" class="hidden">Score: <span id="current-score">0</span></div>
+            <div id="game-message" class="hidden"></div>
+            <button id="mute-btn">🔊</button>
+        </div>
+        <audio id="game-bgm" loop preload="auto">
+            <source src="https://cdn.pixabay.com/audio/2022/01/21/audio_31b8303f3d.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+    <script src="game.js"></script>
+</body>
+
+</html>
